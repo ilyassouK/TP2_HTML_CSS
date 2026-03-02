@@ -1,12 +1,15 @@
+/* common.css — shared base styles */
 
 *,
 *::before,
 *::after {
 	box-sizing: border-box;
 }
+
 body {
 	margin: 0;
 }
+
 .main-header {
 	color: #fafafa;
 	text-align: center;
@@ -19,27 +22,29 @@ body {
 	text-align: center;
 	padding: 0 44px;
 }
+
 .main-nav ul {
 	padding: 0;
 	list-style: none;
-	display: flex;
-	justify-content: center;
-	gap: 10px;
 }
+
 .main-nav ul li {
 	margin: 10px 0;
 	background-color: coral;
 	padding: 10px;
 	border-radius: 3px;
 }
+
 .main-nav ul li:hover {
 	background-color: #d46238;
 }
+
 .main-nav ul li a {
 	color: #fafafa;
 	text-decoration: none;
 	padding: 0 5px;
 }
+
 .container {
 	display: flex;
 	flex-direction: column;
@@ -50,17 +55,20 @@ body {
 	background-color: #fcf8f7;
 	padding: 20px;
 	border-radius: 10px;
-	margin: 0 3em;
 }
+
 .card footer {
 	text-align: end;
 }
+
 .card footer a {
 	color: coral;
 }
+
 .bio-figure {
 	float: left;
 }
+
 .main-footer {
 	text-align: center;
 	margin-top: 2em;
@@ -68,6 +76,7 @@ body {
 	padding: .5em 0;
 	color: #fff;
 }
+
 .main-footer address {
 	display: flex;
 	justify-content: space-around;

@@ -1,0 +1,9 @@
+.main-nav ul {
+	display: flex;
+	justify-content: center;
+	gap: 10px;
+}
+
+.card {
+	margin: 0 3em;
+}
